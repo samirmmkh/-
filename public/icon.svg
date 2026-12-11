@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#047857"/>
+  <!-- White Car Silhouette -->
+  <path d="M116 266C116 244 134 226 156 226H356C378 226 396 244 396 266V318C396 327 389 334 380 334H132C123 334 116 327 116 318V266Z" fill="#FFFFFF"/>
+  <path d="M168 158C174 146 186 138 200 138H312C326 138 338 146 344 158L374 226H138L168 158Z" fill="#FFFFFF"/>
+  <!-- Windshield cutout -->
+  <path d="M188 164H324L344 212H168L188 164Z" fill="#047857"/>
+  <!-- Headlights -->
+  <rect x="140" y="256" width="44" height="22" rx="11" fill="#047857" opacity="0.85"/>
+  <rect x="328" y="256" width="44" height="22" rx="11" fill="#047857" opacity="0.85"/>
+  <!-- Wheels -->
+  <circle cx="176" cy="340" r="36" fill="#FFFFFF" stroke="#047857" stroke-width="10"/>
+  <circle cx="336" cy="340" r="36" fill="#FFFFFF" stroke="#047857" stroke-width="10"/>
+</svg>

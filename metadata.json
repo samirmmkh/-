@@ -1,0 +1,6 @@
+{
+  "name": "مشواري — توصيل ومشاوير القرية",
+  "description": "منصة مشواري المحلية لطلب التوك توك والموتوسيكل والسيارة وتوصيل الطلبات بقاعدة بيانات SQLite محلية وخريطة تفاعلية.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
